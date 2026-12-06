@@ -1,0 +1,1930 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Bakers and Sweets | Royal Mithai, Artisanal Bakery & Awadhi Dining — Lucknow</title>
+    
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: '#FDFBF7',
+                        ivoryDark: '#F4EFE6',
+                        maroon: {
+                            DEFAULT: '#6B1D2F',
+                            dark: '#4D1220',
+                            light: '#8A283F'
+                        },
+                        gold: {
+                            DEFAULT: '#C8963E',
+                            light: '#DFB362',
+                            dark: '#A67827'
+                        },
+                        espresso: {
+                            DEFAULT: '#2C1A1D',
+                            muted: '#5D484B'
+                        },
+                        pistachio: {
+                            DEFAULT: '#4A6B53',
+                            light: '#EBF2ED'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'luxury': '0 15px 40px -15px rgba(44, 26, 29, 0.12)',
+                        'gold-glow': '0 8px 25px -5px rgba(200, 150, 62, 0.35)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Subtle Awadhi Jaali / Geometric Pattern Overlay */
+        .awadhi-pattern {
+            background-image: radial-gradient(rgba(200, 150, 62, 0.16) 1px, transparent 1px),
+                              radial-gradient(rgba(107, 29, 47, 0.08) 1px, #FDFBF7 1px);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+        }
+        
+        .maroon-pattern {
+            background-color: #6B1D2F;
+            background-image: radial-gradient(rgba(200, 150, 62, 0.14) 1.25px, transparent 1.25px);
+            background-size: 24px 24px;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FDFBF7;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C8963E;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6B1D2F;
+        }
+
+        /* Smooth Marquee */
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: inline-flex;
+            white-space: nowrap;
+            animation: marquee 28s linear infinite;
+        }
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+
+        /* Toast Notification Slide */
+        @keyframes slideInRight {
+            from { transform: translateX(110%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        .toast-enter {
+            animation: slideInRight 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Hide scrollbars on horizontal pill bars */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-ivory text-espresso font-sans antialiased selection:bg-maroon selection:text-ivory overflow-x-hidden">
+
+    <!-- ==================== 1. TOP ANNOUNCEMENT TICKER ==================== -->
+    <div class="bg-espresso text-ivory text-xs sm:text-sm py-2 overflow-hidden border-b border-gold/30 relative z-50">
+        <div class="animate-marquee flex items-center gap-12 font-medium tracking-wide">
+            <span class="flex items-center gap-2"><i class="fa-solid fa-bolt text-gold"></i> Same-Day Express Delivery across Lucknow (BKT, Gomti Nagar, Aliganj & Indira Nagar)</span>
+            <span class="text-gold">✦</span>
+            <span class="flex items-center gap-2"><i class="fa-solid fa-gift text-gold"></i> Complimentary Royal Assorted Gift Box on orders above ₹1,499</span>
+            <span class="text-gold">✦</span>
+            <span class="flex items-center gap-2"><i class="fa-solid fa-tag text-gold"></i> Use Code <strong class="text-gold-light font-bold px-1.5 py-0.5 bg-maroon rounded">NAWABI15</strong> for 15% Off Your First Order</span>
+            <span class="text-gold">✦</span>
+            <!-- Duplicate set for seamless loop -->
+            <span class="flex items-center gap-2"><i class="fa-solid fa-bolt text-gold"></i> Same-Day Express Delivery across Lucknow (Hazratganj, Gomti Nagar, Aliganj & Indira Nagar)</span>
+            <span class="text-gold">✦</span>
+            <span class="flex items-center gap-2"><i class="fa-solid fa-gift text-gold"></i> Complimentary Royal Assorted Gift Box on orders above ₹1,499</span>
+            <span class="text-gold">✦</span>
+            <span class="flex items-center gap-2"><i class="fa-solid fa-tag text-gold"></i> Use Code <strong class="text-gold-light font-bold px-1.5 py-0.5 bg-maroon rounded">NAWABI15</strong> for 15% Off Your First Order</span>
+        </div>
+    </div>
+
+    <!-- ==================== 2. STICKY GLASSMORPHIC NAVIGATION ==================== -->
+    <header class="sticky top-0 z-40 bg-ivory/90 backdrop-blur-md border-b border-gold/25 shadow-sm transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 gap-3">
+                
+                <!-- Brand Logo + Heritage Crest -->
+                <a href="#" class="flex items-center gap-3 group shrink-0">
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-maroon flex items-center justify-center border-2 border-gold shadow-md group-hover:scale-105 transition-transform">
+                        <!-- Custom Royal Lotus & Crown Emblem SVG -->
+                        <svg class="w-7 h-7 text-gold" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M18 4L21.5 11L29 9L26 17H10L7 9L14.5 11L18 4Z" fill="currentColor"/>
+                            <path d="M9 20H27L25 26C25 27.6569 23.6569 29 22 29H14C12.3431 29 11 27.6569 11 26L9 20Z" stroke="currentColor" stroke-width="2" fill="rgba(200,150,62,0.2)"/>
+                            <circle cx="18" cy="32" r="1.5" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="font-serif font-bold text-lg sm:text-xl md:text-2xl text-maroon tracking-tight leading-none">Shree Bakers</span>
+                            <span class="hidden sm:inline-block text-[10px] font-bold uppercase tracking-widest bg-gold/20 text-maroon px-1.5 py-0.5 rounded">Est. 1988</span>
+                        </div>
+                        <p class="text-[11px] sm:text-xs font-medium text-espresso-muted tracking-wider uppercase mt-0.5">&amp; Royal Sweets • Lucknow</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-espresso">
+                    <button onclick="filterAndScroll('Mithai')" class="hover:text-maroon transition-colors py-2">Royal Mithai</button>
+                    <button onclick="filterAndScroll('Bakery')" class="hover:text-maroon transition-colors py-2">Artisan Bakery</button>
+                    <button onclick="filterAndScroll('Restaurant')" class="hover:text-maroon transition-colors py-2">Awadhi Kitchen</button>
+                    <button onclick="openBoxBuilder()" class="text-maroon hover:text-gold-dark transition-colors py-2 flex items-center gap-1.5">
+                        <i class="fa-solid fa-box-open text-gold"></i> Custom Gift Box
+                    </button>
+                    <a href="#dining-section" class="hover:text-maroon transition-colors py-2">Book Table</a>
+                    <a href="#legacy-section" class="hover:text-maroon transition-colors py-2">Our Legacy</a>
+                </nav>
+
+                <!-- Right Controls: Location Selector, Search & Cart -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <!-- Lucknow Locality Selector -->
+                    <div class="hidden md:flex items-center bg-ivoryDark border border-gold/30 rounded-full px-3 py-1.5 text-xs font-medium text-espresso">
+                        <i class="fa-solid fa-location-dot text-maroon mr-1.5"></i>
+                        <select id="locality-select" aria-label="Select Lucknow Outlet" class="bg-transparent focus:outline-none cursor-pointer font-semibold text-espresso pr-1">
+                            <option value="Hazratganj (Flagship)">Hazratganj</option>
+                            <option value="Gomti Nagar (Patrakarpuram)">Gomti Nagar</option>
+                            <option value="Aliganj (Kapoorthala)">Aliganj</option>
+                            <option value="Indira Nagar (Bhootnath)">Indira Nagar</option>
+                        </select>
+                    </div>
+
+                    <!-- Search Toggle Button -->
+                    <button onclick="toggleSearchBar()" aria-label="Search Menu" class="w-10 h-10 rounded-full bg-ivoryDark hover:bg-gold/20 border border-gold/25 flex items-center justify-center text-espresso transition-colors">
+                        <i class="fa-solid fa-magnifying-glass text-sm"></i>
+                    </button>
+
+                    <!-- Live Cart Drawer Trigger -->
+                    <button onclick="openCart()" class="relative flex items-center gap-2 bg-maroon hover:bg-maroon-dark text-ivory px-3.5 sm:px-4 py-2.5 rounded-full font-semibold text-sm shadow-md transition-all active:scale-95">
+                        <i class="fa-solid fa-bag-shopping text-gold-light"></i>
+                        <span class="hidden sm:inline">Cart</span>
+                        <span id="nav-cart-badge" class="bg-gold text-espresso font-bold text-xs w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                    </button>
+
+                    <!-- Mobile Menu Button -->
+                    <button onclick="toggleMobileMenu()" aria-label="Open Navigation Menu" class="lg:hidden w-10 h-10 rounded-full bg-ivoryDark border border-gold/25 flex items-center justify-center text-espresso">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Collapsible Live Search Bar -->
+            <div id="header-search-bar" class="hidden pb-4 transition-all">
+                <div class="relative max-w-2xl mx-auto">
+                    <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-espresso-muted"></i>
+                    <input type="text" id="global-search-input" oninput="handleSearch(this.value)" placeholder="Search Kaju Katli, Malai Gilori, Belgian Truffle Cake, Galouti Kebab..." class="w-full pl-11 pr-10 py-2.5 rounded-full bg-white border border-gold/40 focus:border-maroon focus:outline-none text-sm shadow-inner">
+                    <button onclick="clearSearch()" class="absolute right-3.5 top-1/2 -translate-y-1/2 text-xs text-espresso-muted hover:text-maroon">Clear</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Slide-Down Nav Menu -->
+        <div id="mobile-nav-menu" class="hidden lg:hidden bg-ivory border-t border-gold/20 px-4 pt-3 pb-5 space-y-2 shadow-xl">
+            <div class="flex items-center justify-between bg-ivoryDark p-2.5 rounded-xl mb-2">
+                <span class="text-xs font-semibold text-espresso-muted flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-maroon"></i> Lucknow Outlet:</span>
+                <select onchange="document.getElementById('locality-select').value = this.value" class="bg-transparent text-xs font-bold text-maroon focus:outline-none">
+                    <option value="Hazratganj (Flagship)">Hazratganj</option>
+                    <option value="Gomti Nagar (Patrakarpuram)">Gomti Nagar</option>
+                    <option value="Aliganj (Kapoorthala)">Aliganj</option>
+                    <option value="Indira Nagar (Bhootnath)">Indira Nagar</option>
+                </select>
+            </div>
+            <button onclick="filterAndScroll('Mithai'); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded-lg font-semibold hover:bg-ivoryDark">Royal Mithai (Sweets)</button>
+            <button onclick="filterAndScroll('Bakery'); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded-lg font-semibold hover:bg-ivoryDark">Artisan Bakery & Cakes</button>
+            <button onclick="filterAndScroll('Restaurant'); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded-lg font-semibold hover:bg-ivoryDark">Awadhi Kitchen (Restaurant)</button>
+            <button onclick="openBoxBuilder(); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded-lg font-semibold text-maroon bg-gold/15">✦ Build Custom Mithai Box</button>
+            <a href="#dining-section" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg font-semibold hover:bg-ivoryDark">Book Dining Table</a>
+            <a href="#legacy-section" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg font-semibold hover:bg-ivoryDark">Our Nawabi Legacy</a>
+        </div>
+    </header>
+
+    <!-- ==================== 3. HIGH-CONVERSION HERO SECTION ==================== -->
+    <section class="relative awadhi-pattern pt-8 pb-16 lg:py-20 overflow-hidden border-b border-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Left Editorial Content (7 cols) -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-maroon/10 border border-maroon/20 text-maroon text-xs sm:text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-pistachio animate-pulse"></span>
+                        100% Pure Vegetarian • Crafted in the Heart of Lucknow
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-espresso leading-[1.12] tracking-tight">
+                        Where <span class="text-maroon italic">Nawabi Heritage</span> Meets Artisanal Indulgence.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-espresso-muted max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        From 24K silver-leafed Kaju Katli and melt-in-mouth Lucknowi Malai Gilori to small-batch Belgian truffle cakes and royal Awadhi vegetarian feasts — freshly handcrafted every morning in Hazratganj &amp; Gomti Nagar.
+                    </p>
+
+                    <!-- Dual High-Conversion CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#catalog-section" class="w-full sm:w-auto px-8 py-4 rounded-full bg-maroon hover:bg-maroon-dark text-ivory font-semibold text-base shadow-luxury hover:shadow-xl transition-all flex items-center justify-center gap-2.5 group">
+                            <span>Order Fresh Now</span>
+                            <i class="fa-solid fa-arrow-right text-gold-light group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <button onclick="openBoxBuilder()" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white hover:bg-ivoryDark text-maroon border-2 border-gold font-semibold text-base shadow-sm hover:shadow-gold-glow transition-all flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-gift text-gold"></i>
+                            <span>Build a Custom Mithai Box</span>
+                        </button>
+                    </div>
+
+                    <!-- Trust Badges Row -->
+                    <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-6 border-t border-gold/25 max-w-xl mx-auto lg:mx-0">
+                        <div class="flex flex-col sm:flex-row items-center lg:items-start gap-2 text-center sm:text-left">
+                            <div class="w-9 h-9 rounded-full bg-gold/20 text-maroon flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-award text-sm"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-xs sm:text-sm text-espresso">100% Desi Ghee</p>
+                                <p class="text-[11px] text-espresso-muted">Pure A2 Cow Ghee</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-col sm:flex-row items-center lg:items-start gap-2 text-center sm:text-left">
+                            <div class="w-9 h-9 rounded-full bg-pistachio-light text-pistachio flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-fire-burner text-sm"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-xs sm:text-sm text-espresso">Baked Hourly</p>
+                                <p class="text-[11px] text-espresso-muted">100% Eggless Options</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-col sm:flex-row items-center lg:items-start gap-2 text-center sm:text-left">
+                            <div class="w-9 h-9 rounded-full bg-maroon/10 text-maroon flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-star text-sm text-gold"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-xs sm:text-sm text-espresso">4.9★ in Lucknow</p>
+                                <p class="text-[11px] text-espresso-muted">12,000+ Happy Families</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Editorial Collage (5 cols) -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-maroon-dark aspect-[4/4.3]">
+                        <img src="https://images.unsplash.com/photo-1605197161470-5d2a9af0ac7e?auto=format&fit=crop&w=900&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x850/6B1D2F/FDFBF7?text=Shree+Royal+Mithai+Collection';"
+                             alt="Royal Assorted Indian Mithai Platter by Shree Bakers Lucknow" 
+                             class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/20 to-transparent"></div>
+                        
+                        <!-- Floating Royal Card inside Hero Image -->
+                        <div class="absolute bottom-5 left-5 right-5 bg-ivory/95 backdrop-blur-md p-4 rounded-2xl border border-gold/40 shadow-lg flex items-center justify-between gap-3">
+                            <div>
+                                <span class="text-[10px] font-bold uppercase tracking-widest text-gold-dark">Signature of the Season</span>
+                                <h3 class="font-serif font-bold text-base sm:text-lg text-espresso">Nawabi Shahi Mithai &amp; Gilori Box</h3>
+                                <p class="text-xs text-espresso-muted">Hand-rolled silver vark &amp; saffron malai</p>
+                            </div>
+                            <button onclick="quickAddById('m2')" class="shrink-0 bg-maroon hover:bg-maroon-dark text-ivory px-3.5 py-2 rounded-xl text-xs font-bold shadow transition-colors">
+                                + ₹680
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Decorative Floating Seal -->
+                    <div class="hidden sm:flex absolute -top-5 -left-5 w-24 h-24 rounded-full bg-maroon text-ivory border-2 border-gold shadow-xl flex-col items-center justify-center text-center p-2 rotate-[-10deg]">
+                        <span class="text-[10px] uppercase tracking-widest text-gold font-semibold">Since</span>
+                        <span class="font-serif font-bold text-xl leading-none my-0.5">1988</span>
+                        <span class="text-[9px] text-ivory/90">Hazratganj</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. SIGNATURE CATEGORIES STRIP ==================== -->
+    <section class="py-12 bg-ivoryDark/60 border-b border-gold/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-2">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">Curated Culinary Pillars</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-espresso mt-1">Explore Our Four Kitchens</h2>
+                </div>
+                <p class="text-sm text-espresso-muted">Tap a specialty to filter our fresh daily menu</p>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <!-- Category 1 -->
+                <button onclick="filterAndScroll('Mithai')" class="group relative rounded-2xl overflow-hidden aspect-[4/3] shadow-md hover:shadow-luxury transition-all text-left border border-gold/25">
+                    <img src="https://images.unsplash.com/photo-1589119908995-c6837fa14848?auto=format&fit=crop&w=600&q=80" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/600x450/6B1D2F/FDFBF7?text=Royal+Mithai';"
+                         alt="Royal Mithai" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-espresso/90 via-espresso/30 to-transparent"></div>
+                    <div class="absolute bottom-3.5 left-4 right-4 text-ivory">
+                        <span class="text-[10px] uppercase tracking-wider text-gold-light font-semibold">Pure Desi Ghee</span>
+                        <h3 class="font-serif text-lg sm:text-xl font-bold">Royal Mithai</h3>
+                    </div>
+                </button>
+
+                <!-- Category 2 -->
+                <button onclick="filterAndScroll('Bakery')" class="group relative rounded-2xl overflow-hidden aspect-[4/3] shadow-md hover:shadow-luxury transition-all text-left border border-gold/25">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/600x450/2C1A1D/FDFBF7?text=Artisan+Bakery';"
+                         alt="Artisan Bakery" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-espresso/90 via-espresso/30 to-transparent"></div>
+                    <div class="absolute bottom-3.5 left-4 right-4 text-ivory">
+                        <span class="text-[10px] uppercase tracking-wider text-gold-light font-semibold">100% Eggless Available</span>
+                        <h3 class="font-serif text-lg sm:text-xl font-bold">Artisan Bakery</h3>
+                    </div>
+                </button>
+
+                <!-- Category 3 -->
+                <button onclick="filterAndScroll('Restaurant')" class="group relative rounded-2xl overflow-hidden aspect-[4/3] shadow-md hover:shadow-luxury transition-all text-left border border-gold/25">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/600x450/4A6B53/FDFBF7?text=Awadhi+Kitchen';"
+                         alt="Awadhi Kitchen" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-espresso/90 via-espresso/30 to-transparent"></div>
+                    <div class="absolute bottom-3.5 left-4 right-4 text-ivory">
+                        <span class="text-[10px] uppercase tracking-wider text-gold-light font-semibold">Fine Veg Dining</span>
+                        <h3 class="font-serif text-lg sm:text-xl font-bold">Awadhi Kitchen</h3>
+                    </div>
+                </button>
+
+                <!-- Category 4 -->
+                <button onclick="filterAndScroll('Hampers')" class="group relative rounded-2xl overflow-hidden aspect-[4/3] shadow-md hover:shadow-luxury transition-all text-left border border-gold/25">
+                    <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=600&q=80" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/600x450/C8963E/2C1A1D?text=Festive+Hampers';"
+                         alt="Festive Hampers" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-espresso/90 via-espresso/30 to-transparent"></div>
+                    <div class="absolute bottom-3.5 left-4 right-4 text-ivory">
+                        <span class="text-[10px] uppercase tracking-wider text-gold-light font-semibold">Weddings &amp; Gifting</span>
+                        <h3 class="font-serif text-lg sm:text-xl font-bold">Festive Hampers</h3>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. INTERACTIVE PRODUCT CATALOG & FILTERING ==================== -->
+    <section id="catalog-section" class="py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">Freshly Prepared Every Morning</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-espresso mt-2">The Royal Menu &amp; Patisserie</h2>
+                <p class="text-sm sm:text-base text-espresso-muted mt-3">Select your preferred weight or portion size on any delicacy. All items are 100% pure vegetarian and dispatched fresh from our nearest Lucknow kitchen.</p>
+            </div>
+
+            <!-- Category Tabs & Dietary Filter Bar -->
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-8 border-b border-gold/20">
+                <!-- Category Tabs -->
+                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" id="category-tabs">
+                    <button data-cat="All" onclick="setCategory('All')" class="cat-tab active px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap bg-maroon text-ivory shadow-sm transition-all">All Specials (16)</button>
+                    <button data-cat="Mithai" onclick="setCategory('Mithai')" class="cat-tab px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap bg-white text-espresso border border-gold/30 hover:border-maroon transition-all">Royal Mithai</button>
+                    <button data-cat="Bakery" onclick="setCategory('Bakery')" class="cat-tab px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap bg-white text-espresso border border-gold/30 hover:border-maroon transition-all">Artisan Bakery &amp; Cakes</button>
+                    <button data-cat="Restaurant" onclick="setCategory('Restaurant')" class="cat-tab px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap bg-white text-espresso border border-gold/30 hover:border-maroon transition-all">Awadhi Restaurant</button>
+                    <button data-cat="Hampers" onclick="setCategory('Hampers')" class="cat-tab px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap bg-white text-espresso border border-gold/30 hover:border-maroon transition-all">Festive Hampers</button>
+                </div>
+
+                <!-- Dietary & Tag Pill Toggles -->
+                <div class="flex items-center flex-wrap gap-2">
+                    <span class="text-xs font-semibold text-espresso-muted mr-1"><i class="fa-solid fa-sliders text-gold mr-1"></i> Filter:</span>
+                    <button onclick="toggleTagFilter('Bestseller')" id="tag-Bestseller" class="tag-pill px-3.5 py-1.5 rounded-full text-xs font-semibold border border-gold/35 bg-white text-espresso hover:bg-gold/10 transition-colors">
+                        ★ Bestseller
+                    </button>
+                    <button onclick="toggleTagFilter('Desi Ghee')" id="tag-Desi Ghee" class="tag-pill px-3.5 py-1.5 rounded-full text-xs font-semibold border border-gold/35 bg-white text-espresso hover:bg-gold/10 transition-colors">
+                        Pure Desi Ghee
+                    </button>
+                    <button onclick="toggleTagFilter('Eggless')" id="tag-Eggless" class="tag-pill px-3.5 py-1.5 rounded-full text-xs font-semibold border border-pistachio/40 bg-pistachio-light/60 text-pistachio hover:bg-pistachio hover:text-white transition-colors">
+                        <span class="inline-block w-2 h-2 rounded-full bg-pistachio mr-1"></span>100% Eggless
+                    </button>
+                    <button onclick="toggleTagFilter('Sugar-Free')" id="tag-Sugar-Free" class="tag-pill px-3.5 py-1.5 rounded-full text-xs font-semibold border border-gold/35 bg-white text-espresso hover:bg-gold/10 transition-colors">
+                        Sugar-Free
+                    </button>
+                </div>
+            </div>
+
+            <!-- Active Search Indicator -->
+            <div id="active-filter-banner" class="hidden mt-4 flex items-center justify-between bg-gold/15 px-4 py-2.5 rounded-xl text-sm">
+                <span id="filter-status-text" class="font-medium text-espresso"></span>
+                <button onclick="resetAllFilters()" class="text-maroon font-bold hover:underline text-xs">Reset All Filters</button>
+            </div>
+
+            <!-- Product Grid -->
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
+                <!-- Populated dynamically via JS -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="empty-catalog-state" class="hidden text-center py-16 bg-white rounded-3xl border border-gold/25 mt-8">
+                <i class="fa-solid fa-plate-wheat text-4xl text-gold mb-3"></i>
+                <h3 class="font-serif text-2xl font-bold text-espresso">No delicacies match those exact filters</h3>
+                <p class="text-sm text-espresso-muted mt-1 mb-5">Try clearing a dietary tag or exploring our full Lucknow menu.</p>
+                <button onclick="resetAllFilters()" class="px-6 py-2.5 rounded-full bg-maroon text-ivory text-sm font-semibold">Show All Delicacies</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. CUSTOM MITHAI & GIFT BOX BUILDER BANNER ==================== -->
+    <section class="py-16 maroon-pattern text-ivory relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-espresso/60 backdrop-blur-md border border-gold/40 rounded-3xl p-6 sm:p-10 lg:p-12 shadow-2xl">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-4">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold/20 border border-gold/40 text-gold-light text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-crown"></i> Bespoke Nawabi Gifting Studio
+                        </div>
+                        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight">
+                            Curate Your Own <span class="text-gold italic">Royal Mithai Box</span>
+                        </h2>
+                        <p class="text-ivory/85 text-sm sm:text-base leading-relaxed max-w-2xl">
+                            Celebrate weddings, Diwali, Eid, or family milestones the Lucknowi way. Pick a gold-embossed velvet box (12, 24, or 36 pieces), handpick your favorite pure desi ghee mithai, and include a personalized calligraphy message card.
+                        </p>
+                        <div class="flex flex-wrap gap-4 pt-2 text-xs sm:text-sm text-gold-light font-medium">
+                            <span class="flex items-center gap-1.5"><i class="fa-solid fa-check-circle"></i> Gold-Foiled Keepsake Box</span>
+                            <span class="flex items-center gap-1.5"><i class="fa-solid fa-check-circle"></i> Custom Gift Note</span>
+                            <span class="flex items-center gap-1.5"><i class="fa-solid fa-check-circle"></i> Pan-India &amp; Lucknow Express</span>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col items-center justify-center gap-4">
+                        <div class="bg-ivory text-espresso p-5 rounded-2xl w-full shadow-xl border-2 border-gold">
+                            <div class="flex items-center justify-between border-b border-gold/25 pb-3 mb-3">
+                                <span class="font-serif font-bold text-lg text-maroon">Interactive Box Studio</span>
+                                <span class="text-xs font-bold bg-pistachio-light text-pistachio px-2.5 py-1 rounded-full">Starting ₹540</span>
+                            </div>
+                            <p class="text-xs text-espresso-muted mb-4">Mix &amp; match Kaju Katli, Malai Gilori, Motichoor Laddoo, Pista Roll &amp; Kalakand.</p>
+                            <button onclick="openBoxBuilder()" class="w-full py-3.5 rounded-xl bg-maroon hover:bg-maroon-dark text-ivory font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-wand-magic-sparkles text-gold"></i> Launch Box Builder
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. RESTAURANT TABLE RESERVATION & BULK CATERING ==================== -->
+    <section id="dining-section" class="py-16 sm:py-20 bg-ivoryDark/50 border-b border-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                
+                <!-- Left: Fine-Dining Story & Outlet Info (5 cols) -->
+                <div class="lg:col-span-5 bg-maroon text-ivory rounded-3xl p-8 sm:p-10 flex flex-col justify-between shadow-luxury relative overflow-hidden">
+                    <div class="space-y-4 relative z-10">
+                        <span class="text-xs font-bold uppercase tracking-widest text-gold-light">Shree Awadhi Dining Room</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold leading-tight">Dine Like Royalty in Lucknow</h2>
+                        <p class="text-sm text-ivory/85 leading-relaxed">
+                            Experience warm Awadhi hospitality at our pure-vegetarian family dining halls. Savor melt-in-mouth Veg Galouti Kebabs, slow-simmered Dal Makhani, Paneer Lababdar, and piping hot Ulte Tawe Ka Paratha.
+                        </p>
+                        
+                        <div class="space-y-3 pt-4 border-t border-gold/25 text-xs sm:text-sm">
+                            <div class="flex items-start gap-3">
+                                <i class="fa-solid fa-location-dot text-gold mt-1"></i>
+                                <div>
+                                    <p class="font-bold text-gold-light">Hazratganj Flagship &amp; Dining</p>
+                                    <p class="text-ivory/80">42 Mahatma Gandhi Marg, Near Janpath, Hazratganj, Lucknow</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <i class="fa-solid fa-location-dot text-gold mt-1"></i>
+                                <div>
+                                    <p class="font-bold text-gold-light">Gomti Nagar Royal Lounge</p>
+                                    <p class="text-ivory/80">Viram Khand 1, Near Patrakarpuram Crossing, Gomti Nagar, Lucknow</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-clock text-gold"></i>
+                                <p class="text-ivory/90">Open Daily: 8:00 AM – 11:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Corporate & Wedding Bulk Inquiry Trigger -->
+                    <div class="mt-8 pt-5 border-t border-gold/30 relative z-10">
+                        <p class="text-xs text-gold-light font-semibold mb-2">Planning a Lucknow Wedding or Corporate Event?</p>
+                        <button onclick="openBulkModal()" class="w-full py-3 px-4 rounded-xl bg-gold hover:bg-gold-light text-espresso font-bold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-handshake"></i> Request Wedding &amp; Bulk Mithai Quote
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right: Instant Table Reservation Form (7 cols) -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-10 border border-gold/30 shadow-luxury">
+                    <div class="mb-6">
+                        <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">Instant Confirmation</span>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-espresso mt-1">Reserve a Family Dining Table</h3>
+                        <p class="text-sm text-espresso-muted mt-1">Skip the weekend queue at Hazratganj or Gomti Nagar.</p>
+                    </div>
+
+                    <form id="table-booking-form" onsubmit="handleTableBooking(event)" class="space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-espresso mb-1.5">Select Outlet</label>
+                                <select id="book-outlet" required class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/35 focus:border-maroon focus:outline-none text-sm font-medium">
+                                    <option value="Hazratganj Flagship Dining">Hazratganj (MG Marg)</option>
+                                    <option value="Gomti Nagar Royal Lounge">Gomti Nagar (Patrakarpuram)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-espresso mb-1.5">Number of Guests</label>
+                                <select id="book-guests" required class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/35 focus:border-maroon focus:outline-none text-sm font-medium">
+                                    <option value="2 Guests">2 Guests (Couple)</option>
+                                    <option value="4 Guests" selected>4 Guests (Family)</option>
+                                    <option value="6 Guests">6 Guests</option>
+                                    <option value="8+ Guests (Royal Booth)">8+ Guests (Royal Booth)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-espresso mb-1.5">Preferred Date</label>
+                                <input type="date" id="book-date" required class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/35 focus:border-maroon focus:outline-none text-sm font-medium">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-espresso mb-1.5">Dining Slot</label>
+                                <select id="book-time" required class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/35 focus:border-maroon focus:outline-none text-sm font-medium">
+                                    <option value="1:00 PM (Royal Lunch)">1:00 PM (Royal Lunch)</option>
+                                    <option value="2:30 PM (Afternoon)">2:30 PM (Afternoon)</option>
+                                    <option value="7:30 PM (Early Dinner)">7:30 PM (Early Dinner)</option>
+                                    <option value="8:30 PM (Prime Dinner)" selected>8:30 PM (Prime Dinner)</option>
+                                    <option value="9:45 PM (Late Evening)">9:45 PM (Late Evening)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-espresso mb-1.5">Your Full Name</label>
+                                <input type="text" id="book-name" required placeholder="e.g., Siddharth Rastogi" class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/35 focus:border-maroon focus:outline-none text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-espresso mb-1.5">Mobile Number (+91)</label>
+                                <input type="tel" id="book-phone" required placeholder="e.g., 98390 12345" class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/35 focus:border-maroon focus:outline-none text-sm">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-xl bg-maroon hover:bg-maroon-dark text-ivory font-bold text-sm sm:text-base shadow-lg transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-calendar-check text-gold-light"></i> Confirm Table Reservation
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. OUR LEGACY & LUCKNOW REVIEWS ==================== -->
+    <section id="legacy-section" class="py-16 sm:py-20 awadhi-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Heritage Narrative -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-16">
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-3xl overflow-hidden border-4 border-white shadow-xl aspect-[4/3]">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x600/6B1D2F/FDFBF7?text=Shree+Heritage+Kitchen';"
+                             alt="Artisanal Indian Sweets Craftsmanship" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="lg:col-span-7 space-y-4">
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">38 Years of Culinary Devotion</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso">Preserving Lucknow’s Sweetest Traditions Since 1988</h2>
+                    <p class="text-sm sm:text-base text-espresso-muted leading-relaxed">
+                        What began as a humble family mithai counter in Hazratganj has blossomed into Lucknow’s most cherished destination for pure desi ghee sweets, eggless European-style patisserie, and royal Awadhi dining. Every batch of Kaju Katli is stone-ground from whole Goa cashews, and our Malai Gilori is still folded by master halwais whose craft spans three generations.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-6 pt-3">
+                        <div class="flex items-center gap-2.5 bg-white px-4 py-2.5 rounded-xl border border-gold/30 shadow-sm">
+                            <i class="fa-solid fa-shield-halved text-pistachio text-lg"></i>
+                            <div>
+                                <p class="text-xs font-bold text-espresso">FSSAI Certified</p>
+                                <p class="text-[10px] text-espresso-muted">Lic. No. 12722066001488</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-white px-4 py-2.5 rounded-xl border border-gold/30 shadow-sm">
+                            <i class="fa-solid fa-leaf text-pistachio text-lg"></i>
+                            <div>
+                                <p class="text-xs font-bold text-espresso">Zero Preservatives</p>
+                                <p class="text-[10px] text-espresso-muted">100% Pure Vegetarian Kitchen</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Customer Testimonials from Lucknow Locals -->
+            <div class="text-center mb-10">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">Loved Across the City of Nawabs</span>
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-espresso mt-1">Words from Our Lucknow Patrons</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-gold/25 shadow-sm">
+                    <div class="flex items-center gap-1 text-gold text-xs mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-espresso-muted italic leading-relaxed mb-4">“Their Lucknowi Malai Gilori and Motichoor Laddoos are unmatched. We ordered 45 custom velvet boxes for my sister’s wedding in Gomti Nagar, and every guest asked where they were from!”</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-maroon text-ivory font-serif font-bold flex items-center justify-center text-sm">AM</div>
+                        <div>
+                            <p class="text-xs font-bold text-espresso">Ananya Mehrotra</p>
+                            <p class="text-[11px] text-espresso-muted">Gomti Nagar, Lucknow</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-gold/25 shadow-sm">
+                    <div class="flex items-center gap-1 text-gold text-xs mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-espresso-muted italic leading-relaxed mb-4">“Finding rich, authentic eggless Belgian Truffle cakes in Hazratganj used to be tough until Shree Bakers perfected it. Plus, their Veg Galouti Kebab platter at the restaurant is pure magic.”</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-pistachio text-ivory font-serif font-bold flex items-center justify-center text-sm">RS</div>
+                        <div>
+                            <p class="text-xs font-bold text-espresso">Dr. Rajeev Srivastava</p>
+                            <p class="text-[11px] text-espresso-muted">Mahanagar, Lucknow</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-gold/25 shadow-sm">
+                    <div class="flex items-center gap-1 text-gold text-xs mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-espresso-muted italic leading-relaxed mb-4">“Delivered to Indira Nagar in under 40 minutes! The Rasmalai Tres Leches jar and Hazratganj Chole Bhature arrived piping hot and fresh. Truly Lucknow’s finest culinary institution.”</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-gold text-espresso font-serif font-bold flex items-center justify-center text-sm">ZK</div>
+                        <div>
+                            <p class="text-xs font-bold text-espresso">Zoya Kidwai</p>
+                            <p class="text-[11px] text-espresso-muted">Indira Nagar, Lucknow</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 9. COMPREHENSIVE LUXURY FOOTER ==================== -->
+    <footer class="bg-espresso text-ivory/85 pt-16 pb-8 border-t-4 border-gold">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-ivory/15">
+                
+                <!-- Col 1: Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-maroon border border-gold flex items-center justify-center text-gold font-serif font-bold text-xl">S</div>
+                        <div>
+                            <h4 class="font-serif font-bold text-xl text-ivory">Shree Bakers &amp; Sweets</h4>
+                            <p class="text-[11px] text-gold-light uppercase tracking-widest">Lucknow • Est. 1988</p>
+                        </div>
+                    </div>
+                    <p class="text-xs leading-relaxed text-ivory/75">
+                        Handcrafted pure desi ghee mithai, small-batch artisanal bakery creations, and royal vegetarian Awadhi dining across Lucknow.
+                    </p>
+                    <div class="flex items-center gap-3 pt-1">
+                        <a href="#catalog-section" aria-label="Instagram" class="w-9 h-9 rounded-full bg-ivory/10 hover:bg-gold hover:text-espresso flex items-center justify-center transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#catalog-section" aria-label="Facebook" class="w-9 h-9 rounded-full bg-ivory/10 hover:bg-gold hover:text-espresso flex items-center justify-center transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#catalog-section" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-ivory/10 hover:bg-gold hover:text-espresso flex items-center justify-center transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h5 class="font-serif font-bold text-base text-gold-light mb-4">Quick Navigation</h5>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><button onclick="filterAndScroll('Mithai')" class="hover:text-gold transition-colors">Pure Desi Ghee Mithai</button></li>
+                        <li><button onclick="filterAndScroll('Bakery')" class="hover:text-gold transition-colors">Eggless Designer Cakes &amp; Bakery</button></li>
+                        <li><button onclick="filterAndScroll('Restaurant')" class="hover:text-gold transition-colors">Awadhi Veg Restaurant Menu</button></li>
+                        <li><button onclick="openBoxBuilder()" class="hover:text-gold transition-colors">Custom Mithai Gift Box Studio</button></li>
+                        <li><a href="#dining-section" class="hover:text-gold transition-colors">Table Reservation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Lucknow Outlets -->
+                <div>
+                    <h5 class="font-serif font-bold text-base text-gold-light mb-4">Our Lucknow Outlets</h5>
+                    <ul class="space-y-3 text-xs text-ivory/80">
+                        <li><strong class="text-ivory">Hazratganj (Flagship):</strong> 42 MG Marg, Near Janpath</li>
+                        <li><strong class="text-ivory">Gomti Nagar:</strong> Viram Khand 1, Patrakarpuram</li>
+                        <li><strong class="text-ivory">Aliganj:</strong> Sector A, Kapoorthala Crossing</li>
+                        <li><strong class="text-ivory">Indira Nagar:</strong> C-Block, Bhootnath Market</li>
+                        <li class="pt-1 text-gold-light font-semibold"><i class="fa-solid fa-phone mr-1.5"></i> +91 522 408 1988</li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Festive Newsletter -->
+                <div>
+                    <h5 class="font-serif font-bold text-base text-gold-light mb-4">Festive Pre-Orders &amp; Offers</h5>
+                    <p class="text-xs text-ivory/75 mb-3">Subscribe for early access to Diwali, Holi &amp; Eid limited-edition hampers in Lucknow.</p>
+                    <form onsubmit="handleNewsletter(event)" class="space-y-2.5">
+                        <input type="email" required placeholder="Enter your email address" class="w-full px-3.5 py-2.5 rounded-xl bg-ivory/10 border border-gold/30 text-ivory placeholder-ivory/50 text-xs focus:outline-none focus:border-gold">
+                        <button type="submit" class="w-full py-2.5 rounded-xl bg-gold hover:bg-gold-light text-espresso font-bold text-xs transition-colors">Join the Royal Circle</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-[11px] text-ivory/60 gap-3">
+                <p>© 2026 Shree Bakers and Sweets Pvt. Ltd., Lucknow, Uttar Pradesh. All Rights Reserved.</p>
+                <p>FSSAI Lic: 12722066001488 • 100% Pure Vegetarian Kitchens</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL 1: PRODUCT QUICK VIEW ==================== -->
+    <div id="quick-view-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-espresso/75 backdrop-blur-sm p-4">
+        <div class="bg-ivory rounded-3xl max-w-2xl w-full overflow-hidden border border-gold/40 shadow-2xl relative animate-fadeIn">
+            <button onclick="closeModal('quick-view-modal')" aria-label="Close modal" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-white/90 hover:bg-maroon hover:text-white text-espresso flex items-center justify-center shadow transition-colors">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div id="quick-view-content" class="grid grid-cols-1 md:grid-cols-2">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL 2: CUSTOM MITHAI & GIFT BOX BUILDER ==================== -->
+    <div id="box-builder-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-espresso/75 backdrop-blur-sm p-3 sm:p-4 overflow-y-auto">
+        <div class="bg-ivory rounded-3xl max-w-3xl w-full overflow-hidden border-2 border-gold shadow-2xl my-auto">
+            <!-- Header -->
+            <div class="bg-maroon text-ivory px-6 py-4 flex items-center justify-between border-b border-gold/40">
+                <div>
+                    <span class="text-[10px] uppercase tracking-widest text-gold-light font-bold">Bespoke Nawabi Gifting</span>
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold">Build Your Custom Mithai Box</h3>
+                </div>
+                <button onclick="closeModal('box-builder-modal')" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-ivory">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-6 max-h-[82vh] overflow-y-auto">
+                <!-- Step 1: Select Box Size -->
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-maroon mb-2.5">Step 1: Choose Royal Box Capacity</label>
+                    <div class="grid grid-cols-3 gap-3" id="box-size-options">
+                        <button type="button" onclick="selectBoxSize(12, 540)" data-size="12" class="box-size-btn active p-3 rounded-2xl border-2 border-maroon bg-maroon/5 text-left transition-all">
+                            <p class="font-serif font-bold text-base sm:text-lg text-espresso">12 Pieces</p>
+                            <p class="text-xs text-espresso-muted">Approx. 350g</p>
+                            <p class="text-sm font-bold text-maroon mt-1">₹540</p>
+                        </button>
+                        <button type="button" onclick="selectBoxSize(24, 1020)" data-size="24" class="box-size-btn p-3 rounded-2xl border border-gold/40 bg-white text-left transition-all">
+                            <p class="font-serif font-bold text-base sm:text-lg text-espresso">24 Pieces</p>
+                            <p class="text-xs text-espresso-muted">Approx. 700g</p>
+                            <p class="text-sm font-bold text-maroon mt-1">₹1,020</p>
+                        </button>
+                        <button type="button" onclick="selectBoxSize(36, 1490)" data-size="36" class="box-size-btn p-3 rounded-2xl border border-gold/40 bg-white text-left transition-all">
+                            <p class="font-serif font-bold text-base sm:text-lg text-espresso">36 Pieces</p>
+                            <p class="text-xs text-espresso-muted">Approx. 1.05kg</p>
+                            <p class="text-sm font-bold text-maroon mt-1">₹1,490</p>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step 2: Pick Assortment -->
+                <div>
+                    <div class="flex items-center justify-between mb-2.5">
+                        <label class="text-xs font-bold uppercase tracking-wider text-maroon">Step 2: Fill Your Box (Increments of 4 pcs)</label>
+                        <span id="box-counter-badge" class="text-xs font-bold px-3 py-1 rounded-full bg-gold/25 text-espresso">0 / 12 Pieces Selected</span>
+                    </div>
+                    <div id="box-sweets-list" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <!-- Rendered by JS -->
+                    </div>
+                </div>
+
+                <!-- Step 3: Custom Gold-Foiled Gift Card -->
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-maroon mb-1.5">Step 3: Complimentary Gold-Foiled Gift Message</label>
+                    <input type="text" id="box-gift-message" maxlength="90" placeholder="e.g., Warm Festive Wishes from the Sharma Family, Lucknow!" class="w-full px-4 py-2.5 rounded-xl bg-white border border-gold/40 focus:border-maroon focus:outline-none text-sm">
+                </div>
+
+                <!-- Footer Action -->
+                <div class="pt-3 border-t border-gold/25 flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div>
+                        <p class="text-xs text-espresso-muted">Total Custom Hamper Value</p>
+                        <p id="box-total-price" class="font-serif font-bold text-2xl text-maroon">₹540</p>
+                    </div>
+                    <button id="add-custom-box-btn" onclick="addCustomBoxToCart()" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-maroon hover:bg-maroon-dark text-ivory font-bold text-sm shadow-lg transition-all disabled:opacity-50">
+                        Add Custom Box to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL 3: WEDDING & CORPORATE BULK INQUIRY ==================== -->
+    <div id="bulk-inquiry-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-espresso/75 backdrop-blur-sm p-4">
+        <div class="bg-ivory rounded-3xl max-w-lg w-full overflow-hidden border-2 border-gold shadow-2xl">
+            <div class="bg-maroon text-ivory px-6 py-4 flex items-center justify-between">
+                <h3 class="font-serif text-xl font-bold">Wedding &amp; Corporate Bulk Inquiry</h3>
+                <button onclick="closeModal('bulk-inquiry-modal')" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <form onsubmit="handleBulkSubmit(event)" class="p-6 space-y-4">
+                <p class="text-xs text-espresso-muted">Custom brass/velvet wedding trousseaus, Bhaji boxes, and corporate festive hampers with volume pricing across Uttar Pradesh.</p>
+                <input type="text" required placeholder="Your Name / Company Name" class="w-full px-4 py-2.5 rounded-xl bg-white border border-gold/35 text-sm">
+                <input type="tel" required placeholder="Contact Number (+91)" class="w-full px-4 py-2.5 rounded-xl bg-white border border-gold/35 text-sm">
+                <div class="grid grid-cols-2 gap-3">
+                    <select class="px-4 py-2.5 rounded-xl bg-white border border-gold/35 text-sm">
+                        <option>Wedding Bhaji Boxes</option>
+                        <option>Corporate Gifting</option>
+                        <option>Outdoor Catering</option>
+                    </select>
+                    <input type="number" min="15" placeholder="Est. Boxes (e.g. 50)" required class="px-4 py-2.5 rounded-xl bg-white border border-gold/35 text-sm">
+                </div>
+                <button type="submit" class="w-full py-3 rounded-xl bg-maroon text-ivory font-bold text-sm">Request Callback from Gifting Concierge</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== SLIDE-OVER SHOPPING CART DRAWER ==================== -->
+    <div id="cart-backdrop" onclick="closeCart()" class="fixed inset-0 z-50 hidden bg-espresso/60 backdrop-blur-xs transition-opacity"></div>
+    <aside id="cart-drawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-ivory shadow-2xl border-l border-gold/30 transform translate-x-full transition-transform duration-300 flex flex-col">
+        
+        <!-- Drawer Header -->
+        <div class="bg-maroon text-ivory px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-bag-shopping text-gold-light text-lg"></i>
+                <h3 class="font-serif text-xl font-bold">Your Royal Basket</h3>
+            </div>
+            <button onclick="closeCart()" aria-label="Close cart" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Free Gift & Delivery Progress Bar (Threshold ₹1,499) -->
+        <div class="bg-ivoryDark px-6 py-3 border-b border-gold/25">
+            <div class="flex items-center justify-between text-xs font-semibold mb-1.5">
+                <span id="free-gift-text" class="text-espresso">Add ₹1,499 more for Free Delivery + Gift Box!</span>
+                <span id="free-gift-pct" class="text-maroon font-bold">0%</span>
+            </div>
+            <div class="w-full h-2 bg-white rounded-full overflow-hidden border border-gold/25">
+                <div id="free-gift-bar" class="h-full bg-gradient-to-r from-maroon to-gold transition-all duration-500" style="width: 0%"></div>
+            </div>
+        </div>
+
+        <!-- Cart Items Scroll Area -->
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-4">
+            <!-- Rendered by JS -->
+        </div>
+
+        <!-- Cart Footer Summary & Checkout -->
+        <div id="cart-footer" class="bg-white border-t border-gold/30 p-5 space-y-4 shadow-inner">
+            <!-- Delivery Slot Selector -->
+            <div>
+                <label class="block text-[11px] font-bold uppercase tracking-wider text-espresso-muted mb-1">Lucknow Delivery Speed</label>
+                <div class="grid grid-cols-2 gap-2 text-xs">
+                    <button type="button" onclick="setDeliverySlot('Express 45-Min')" id="slot-express" class="slot-btn py-2 px-2.5 rounded-xl border-2 border-maroon bg-maroon/5 font-bold text-maroon flex items-center justify-center gap-1.5">
+                        <i class="fa-solid fa-bolt text-gold"></i> 45-Min Express
+                    </button>
+                    <button type="button" onclick="setDeliverySlot('Scheduled Evening')" id="slot-scheduled" class="slot-btn py-2 px-2.5 rounded-xl border border-gold/35 bg-ivory font-semibold text-espresso flex items-center justify-center gap-1.5">
+                        <i class="fa-regular fa-clock"></i> Schedule Slot
+                    </button>
+                </div>
+            </div>
+
+            <!-- Promo Code Input -->
+            <div class="flex gap-2">
+                <input type="text" id="promo-input" placeholder="Promo code (Try NAWABI15)" class="flex-1 px-3.5 py-2 rounded-xl bg-ivory border border-gold/35 text-xs uppercase font-semibold focus:outline-none focus:border-maroon">
+                <button onclick="applyPromoCode()" class="px-4 py-2 rounded-xl bg-espresso text-ivory text-xs font-bold hover:bg-maroon transition-colors">Apply</button>
+            </div>
+            <p id="promo-feedback" class="hidden text-xs font-semibold text-pistachio"></p>
+
+            <!-- Price Breakdown -->
+            <div class="space-y-1.5 text-xs border-t border-gold/20 pt-3">
+                <div class="flex justify-between text-espresso-muted">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal" class="font-semibold text-espresso">₹0</span>
+                </div>
+                <div id="discount-row" class="hidden flex justify-between text-pistachio font-semibold">
+                    <span>Promo Discount (NAWABI15 - 15%)</span>
+                    <span id="cart-discount">-₹0</span>
+                </div>
+                <div class="flex justify-between text-espresso-muted">
+                    <span>Lucknow Packaging &amp; Delivery</span>
+                    <span id="cart-delivery-fee" class="font-semibold text-espresso">₹49</span>
+                </div>
+                <div class="flex justify-between text-base font-bold text-espresso pt-1.5 border-t border-gold/20">
+                    <span>Grand Total</span>
+                    <span id="cart-grand-total" class="font-serif text-xl text-maroon">₹0</span>
+                </div>
+            </div>
+
+            <button onclick="openCheckoutModal()" class="w-full py-3.5 rounded-xl bg-maroon hover:bg-maroon-dark text-ivory font-bold text-sm shadow-lg transition-all flex items-center justify-center gap-2">
+                <span>Proceed to Checkout</span>
+                <i class="fa-solid fa-arrow-right text-gold-light"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- ==================== MODAL 4: CHECKOUT & LIVE ORDER RECEIPT ==================== -->
+    <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-espresso/80 backdrop-blur-sm p-4 overflow-y-auto">
+        <div class="bg-ivory rounded-3xl max-w-lg w-full overflow-hidden border-2 border-gold shadow-2xl my-auto">
+            <!-- Checkout Form View -->
+            <div id="checkout-form-view">
+                <div class="bg-maroon text-ivory px-6 py-4 flex items-center justify-between">
+                    <h3 class="font-serif text-xl font-bold">Express Lucknow Checkout</h3>
+                    <button onclick="closeModal('checkout-modal')" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                <form onsubmit="completeOrder(event)" class="p-6 space-y-4">
+                    <div class="bg-gold/15 px-4 py-2.5 rounded-xl text-xs font-semibold text-espresso flex items-center justify-between">
+                        <span>Dispatching from: <strong id="checkout-outlet-label" class="text-maroon">Hazratganj</strong></span>
+                        <span id="checkout-total-pill" class="bg-maroon text-ivory px-2.5 py-1 rounded-full">₹0</span>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-espresso mb-1">Recipient Full Name</label>
+                        <input type="text" id="cust-name" required placeholder="e.g., Aarav Kapoor" class="w-full px-4 py-2.5 rounded-xl bg-white border border-gold/35 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-espresso mb-1">Mobile Number (+91)</label>
+                        <input type="tel" id="cust-phone" required placeholder="e.g., 98391 55443" class="w-full px-4 py-2.5 rounded-xl bg-white border border-gold/35 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-espresso mb-1">Delivery Address in Lucknow</label>
+                        <textarea id="cust-address" required rows="2" placeholder="House/Flat No., Sector/Block, Gomti Nagar / Hazratganj / Aliganj, Lucknow" class="w-full px-4 py-2.5 rounded-xl bg-white border border-gold/35 text-sm"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-espresso mb-1">Payment Method</label>
+                        <div class="grid grid-cols-2 gap-2.5 text-xs font-bold">
+                            <label class="flex items-center gap-2 p-3 rounded-xl border-2 border-maroon bg-maroon/5 cursor-pointer">
+                                <input type="radio" name="paymode" value="UPI / QR Instant" checked class="accent-maroon"> UPI (GPay / PhonePe)
+                            </label>
+                            <label class="flex items-center gap-2 p-3 rounded-xl border border-gold/35 bg-white cursor-pointer">
+                                <input type="radio" name="paymode" value="Cash on Delivery" class="accent-maroon"> Cash on Delivery
+                            </label>
+                        </div>
+                    </div>
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-maroon hover:bg-maroon-dark text-ivory font-bold text-sm shadow-lg transition-all">
+                        Place Fresh Order Now
+                    </button>
+                </form>
+            </div>
+
+            <!-- Order Confirmation Receipt View -->
+            <div id="checkout-receipt-view" class="hidden p-6 sm:p-8 text-center space-y-4">
+                <div class="w-16 h-16 rounded-full bg-pistachio-light text-pistachio mx-auto flex items-center justify-center text-3xl border-2 border-pistachio">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">Shukriya! Order Confirmed</span>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-espresso mt-1">Your Royal Feast is Being Prepared</h3>
+                </div>
+                <div class="bg-white p-4 rounded-2xl border border-gold/35 text-left text-xs space-y-2 shadow-inner">
+                    <div class="flex justify-between border-b border-gold/20 pb-2">
+                        <span class="text-espresso-muted">Order Tracking ID:</span>
+                        <strong id="receipt-order-id" class="text-maroon font-mono">#SBS-LKO-8824</strong>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-espresso-muted">Kitchen Outlet:</span>
+                        <strong id="receipt-outlet">Hazratganj Flagship</strong>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-espresso-muted">Delivery Mode:</span>
+                        <strong id="receipt-slot">45-Min Express</strong>
+                    </div>
+                    <div class="flex justify-between pt-2 border-t border-gold/20 text-sm">
+                        <span class="font-bold">Amount Paid:</span>
+                        <strong id="receipt-amount" class="text-maroon font-serif">₹0</strong>
+                    </div>
+                </div>
+                <p class="text-xs text-espresso-muted">Live SMS &amp; WhatsApp tracking link has been sent to your mobile number.</p>
+                <button onclick="resetAfterOrder()" class="w-full py-3 rounded-xl bg-maroon text-ivory font-bold text-sm">Continue Exploring Menu</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== TOAST NOTIFICATION CONTAINER ==================== -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2.5 max-w-sm pointer-events-none"></div>
+
+    <!-- ==================== JAVASCRIPT APPLICATION LOGIC ==================== -->
+    <script>
+        // 1. AUTHENTIC LUCKNOW PRODUCT CATALOG DATA (16 Items across 4 Categories)
+        const PRODUCTS = [
+            // --- ROYAL MITHAI (6 Items) ---
+            {
+                id: 'm1',
+                name: 'Kaju Katli (24K Silver Vark)',
+                category: 'Mithai',
+                tags: ['Bestseller', 'Desi Ghee', 'Eggless'],
+                image: 'https://images.unsplash.com/photo-1605197161470-5d2a9af0ac7e?auto=format&fit=crop&w=700&q=80',
+                description: 'Stone-ground W180 Goa cashews slow-cooked with organic sugar and adorned with edible 24K pure chandi vark.',
+                ingredients: 'Goa Cashews (78%), Cane Sugar, Pure A2 Desi Ghee, Edible Silver Leaf, Green Cardamom.',
+                shelfLife: '15 Days at Room Temperature',
+                allergens: 'Contains Tree Nuts (Cashew)',
+                variants: [
+                    { label: '250g', price: 340 },
+                    { label: '500g', price: 660 },
+                    { label: '1kg', price: 1290 }
+                ]
+            },
+            {
+                id: 'm2',
+                name: 'Lucknowi Malai Gilori',
+                category: 'Mithai',
+                tags: ['Bestseller', 'Eggless'],
+                image: 'https://images.unsplash.com/photo-1589119908995-c6837fa14848?auto=format&fit=crop&w=700&q=80',
+                description: 'Nawabi specialty — delicate paper-thin malai sheets stuffed with saffron-infused khoya, chironji & crushed pistachios.',
+                ingredients: 'Full-Cream Buffalo Milk Malai, Khoya, Kashmiri Mongra Saffron, Pistachio, Chironji, Mishri.',
+                shelfLife: '3 Days (Keep Refrigerated)',
+                allergens: 'Contains Dairy & Tree Nuts',
+                variants: [
+                    { label: '6 Pcs (250g)', price: 360 },
+                    { label: '12 Pcs (500g)', price: 680 },
+                    { label: '24 Pcs (1kg)', price: 1320 }
+                ]
+            },
+            {
+                id: 'm3',
+                name: 'Motichoor Desi Ghee Laddoo',
+                category: 'Mithai',
+                tags: ['Bestseller', 'Desi Ghee', 'Eggless'],
+                image: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=80',
+                description: 'Micro-pearls of gram flour fried in pure cow desi ghee, soaked in saffron syrup with crunchy melon seeds.',
+                ingredients: 'Fine Besan, Pure A2 Cow Desi Ghee, Sugar, Magaz (Melon Seeds), Saffron, Cardamom.',
+                shelfLife: '7 Days in Cool Dry Place',
+                allergens: 'Contains Dairy (Ghee)',
+                variants: [
+                    { label: '250g', price: 240 },
+                    { label: '500g', price: 460 },
+                    { label: '1kg', price: 890 }
+                ]
+            },
+            {
+                id: 'm4',
+                name: 'Shahi Gulab Jamun (Hot)',
+                category: 'Mithai',
+                tags: ['Desi Ghee', 'Eggless'],
+                image: 'https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?auto=format&fit=crop&w=700&q=80',
+                description: 'Soft khoya & chenna dumplings fried in pure ghee and steeped in warm rosewater & cardamom syrup.',
+                ingredients: 'Fresh Khoya, Paneer, Pure Desi Ghee, Kannauj Rosewater, Green Cardamom, Sugar.',
+                shelfLife: '5 Days (Best Served Warm)',
+                allergens: 'Contains Dairy & Gluten',
+                variants: [
+                    { label: '6 Pcs', price: 210 },
+                    { label: '12 Pcs', price: 400 },
+                    { label: '24 Pcs', price: 780 }
+                ]
+            },
+            {
+                id: 'm5',
+                name: 'Roasted Badam & Pista Barfi',
+                category: 'Mithai',
+                tags: ['Desi Ghee', 'Eggless'],
+                image: 'https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=700&q=80',
+                description: 'Slow-roasted California almonds & Iranian pistachios layered into a rich, aromatic fudge.',
+                ingredients: 'California Almonds, Iranian Pistachios, Pure Desi Ghee, Khoya, Saffron.',
+                shelfLife: '12 Days',
+                allergens: 'Contains Tree Nuts & Dairy',
+                variants: [
+                    { label: '250g', price: 380 },
+                    { label: '500g', price: 740 },
+                    { label: '1kg', price: 1450 }
+                ]
+            },
+            {
+                id: 'm6',
+                name: 'Sugar-Free Anjeer & Walnut Roll',
+                category: 'Mithai',
+                tags: ['Sugar-Free', 'Desi Ghee', 'Eggless'],
+                image: 'https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&w=700&q=80',
+                description: 'Naturally sweetened with Afghan figs and dates, rolled with crunchy Kashmiri walnuts and almonds.',
+                ingredients: 'Afghan Figs (Anjeer), Medjool Dates, Kashmiri Walnuts, Almonds, A2 Ghee, Poppy Seeds.',
+                shelfLife: '20 Days',
+                allergens: 'Contains Tree Nuts & Dairy',
+                variants: [
+                    { label: '250g', price: 410 },
+                    { label: '500g', price: 790 },
+                    { label: '1kg', price: 1540 }
+                ]
+            },
+
+            // --- ARTISAN BAKERY & CAKES (4 Items) ---
+            {
+                id: 'b1',
+                name: 'Belgian Truffle Eggless Cake',
+                category: 'Bakery',
+                tags: ['Bestseller', 'Eggless'],
+                image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80',
+                description: 'Three layers of moist dark cocoa sponge layered with silky 54% Belgian couverture chocolate ganache.',
+                ingredients: '54% Belgian Dark Chocolate, Fresh Cream, Unbleached Flour, Dutch Cocoa, Cane Sugar.',
+                shelfLife: '3 Days Refrigerated',
+                allergens: 'Contains Dairy, Gluten & Soy',
+                variants: [
+                    { label: '500g', price: 650 },
+                    { label: '1kg', price: 1220 },
+                    { label: '1.5kg', price: 1790 }
+                ]
+            },
+            {
+                id: 'b2',
+                name: 'Rasmalai Tres Leches Jar',
+                category: 'Bakery',
+                tags: ['Bestseller', 'Eggless'],
+                image: 'https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=700&q=80',
+                description: 'Our Hazratganj viral fusion dessert: saffron-cardamom milk-soaked vanilla sponge topped with soft rasmalai & pistachios.',
+                ingredients: 'Eggless Vanilla Sponge, Saffron Rasmalai, Whipped Mascarpone Cream, Pistachios, Rose Petals.',
+                shelfLife: '2 Days Refrigerated',
+                allergens: 'Contains Dairy, Gluten & Nuts',
+                variants: [
+                    { label: 'Single Jar (220g)', price: 240 },
+                    { label: 'Pack of 2 Jars', price: 460 },
+                    { label: 'Party Pack of 4', price: 890 }
+                ]
+            },
+            {
+                id: 'b3',
+                name: 'Freshly Baked Khari & Jeera Biscuits',
+                category: 'Bakery',
+                tags: ['Eggless'],
+                image: 'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=80',
+                description: 'Flaky, golden-baked puff pastry khari paired with roasted cumin butter biscuits — Lucknow’s favorite chai companion.',
+                ingredients: 'Refined Wheat Flour, Cultured Table Butter, Roasted Cumin (Jeera), Rock Salt.',
+                shelfLife: '25 Days in Airtight Tin',
+                allergens: 'Contains Dairy & Gluten',
+                variants: [
+                    { label: '400g Combo Tin', price: 260 },
+                    { label: '800g Family Tin', price: 490 }
+                ]
+            },
+            {
+                id: 'b4',
+                name: 'Toasted Almond Butter Croissant',
+                category: 'Bakery',
+                tags: ['Eggless'],
+                image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80',
+                description: '27-layer French laminated pastry filled with house-made almond frangipane and crowned with toasted flaked almonds.',
+                ingredients: 'Cultured Butter, French Pastry Flour, Roasted Almond Cream, Flaked Almonds, Icing Sugar.',
+                shelfLife: '2 Days (Warm 2 mins before eating)',
+                allergens: 'Contains Dairy, Gluten & Almonds',
+                variants: [
+                    { label: 'Box of 2', price: 290 },
+                    { label: 'Box of 4', price: 550 }
+                ]
+            },
+
+            // --- AWADHI RESTAURANT (4 Items) ---
+            {
+                id: 'r1',
+                name: 'Lucknowi Veg Galouti Kebab Platter',
+                category: 'Restaurant',
+                tags: ['Bestseller', 'Desi Ghee', 'Eggless'],
+                image: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=700&q=80',
+                description: 'Melt-in-mouth smoked rajma & mushroom kebabs infused with 32 secret Awadhi spices, served with 2 Ulte Tawe Ka Parathas & mint chutney.',
+                ingredients: 'Red Kidney Beans, Button Mushrooms, Brown Onions, Kewra, Awadhi Potli Masala, Pure Desi Ghee.',
+                shelfLife: 'Consume Fresh Within 3 Hours',
+                allergens: 'Contains Dairy & Gluten',
+                variants: [
+                    { label: 'Regular (4 Kebabs + 2 Parathas)', price: 360 },
+                    { label: 'Family Platter (8 Kebabs + 4 Parathas)', price: 680 }
+                ]
+            },
+            {
+                id: 'r2',
+                name: 'Shahi Paneer Tikka Platter',
+                category: 'Restaurant',
+                tags: ['Eggless'],
+                image: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80',
+                description: 'Charcoal-grilled malai paneer cubes marinated in hung curd, saffron, and roasted gram flour with charred bell peppers.',
+                ingredients: 'Fresh House Paneer, Hung Curd, Kashmiri Chilli, Kasuri Methi, Mustard Oil, Bell Peppers.',
+                shelfLife: 'Consume Fresh',
+                allergens: 'Contains Dairy & Mustard',
+                variants: [
+                    { label: 'Regular (8 Pcs)', price: 340 },
+                    { label: 'Family Pack (16 Pcs)', price: 640 }
+                ]
+            },
+            {
+                id: 'r3',
+                name: 'Dal Makhani & Butter Naan Thali',
+                category: 'Restaurant',
+                tags: ['Bestseller', 'Desi Ghee', 'Eggless'],
+                image: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80',
+                description: '24-hour slow-simmered black lentils finished with white butter, served with Paneer Lababdar, Jeera Pulao, 2 Butter Naans & Gulab Jamun.',
+                ingredients: 'Whole Urad Dal, White Makhan, Tomatoes, Fresh Cream, Paneer, Basmati Rice.',
+                shelfLife: 'Consume Fresh',
+                allergens: 'Contains Dairy & Gluten',
+                variants: [
+                    { label: 'Royal Single Thali', price: 390 },
+                    { label: 'Feast for Two Combo', price: 740 }
+                ]
+            },
+            {
+                id: 'r4',
+                name: 'Chole Bhature (Hazratganj Special)',
+                category: 'Restaurant',
+                tags: ['Bestseller', 'Eggless'],
+                image: 'https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80',
+                description: 'Fluffy paneer-stuffed bhature paired with spiced Pindi chole, tangy imli chutney, pickled carrots & green chillies.',
+                ingredients: 'Kabuli Chickpeas, Pomegranate Seeds, Tea-Leaf Decoction, Paneer-Stuffed Bhature.',
+                shelfLife: 'Consume Fresh',
+                allergens: 'Contains Dairy & Gluten',
+                variants: [
+                    { label: '1 Plate (2 Bhature)', price: 195 },
+                    { label: 'Family Combo (6 Bhature)', price: 540 }
+                ]
+            },
+
+            // --- FESTIVE HAMPERS (2 Items) ---
+            {
+                id: 'h1',
+                name: 'Nawabi Royal Assorted Mithai & Dry Fruit Box',
+                category: 'Hampers',
+                tags: ['Bestseller', 'Desi Ghee', 'Eggless'],
+                image: 'https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=700&q=80',
+                description: 'Gold-embossed velvet keepsake box containing Kaju Katli, Motichoor Laddoo, Badam Barfi, and roasted salted Kashmiri almonds & cashews.',
+                ingredients: 'Assorted Pure Desi Ghee Mithai & Roasted California Almonds & Goa Cashews.',
+                shelfLife: '12 Days',
+                allergens: 'Contains Tree Nuts & Dairy',
+                variants: [
+                    { label: '16-Pc Royal Box (650g)', price: 980 },
+                    { label: '32-Pc Grand Trunk Box (1.3kg)', price: 1850 }
+                ]
+            },
+            {
+                id: 'h2',
+                name: 'Shree Signature Bakery & Mithai Celebration Hamper',
+                category: 'Hampers',
+                tags: ['Eggless', 'Desi Ghee'],
+                image: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=700&q=80',
+                description: 'The best of both worlds: 500g Kaju Katli, Jeera Butter Cookies tin, 2 Rasmalai Tres Leches jars & saffron pistachio dry fruit pouch.',
+                ingredients: 'Kaju Katli, Artisanal Jeera Biscuits, Rasmalai Tres Leches, Roasted Pistachios.',
+                shelfLife: '3 Days (Refrigerate Jars)',
+                allergens: 'Contains Dairy, Gluten & Nuts',
+                variants: [
+                    { label: 'Deluxe Celebration Hamper', price: 1590 }
+                ]
+            }
+        ];
+
+        // 2. APPLICATION STATE
+        let state = {
+            selectedCategory: 'All',
+            activeTags: [],
+            searchQuery: '',
+            selectedVariants: {}, // { productId: variantIndex }
+            cart: [], // { key, id, name, variantLabel, price, qty, image, customNote }
+            promoApplied: false,
+            deliverySlot: 'Express 45-Min',
+            boxBuilder: {
+                size: 12,
+                price: 540,
+                selections: {
+                    'Kaju Katli (24K Silver)': 4,
+                    'Lucknowi Malai Gilori': 4,
+                    'Motichoor Desi Ghee Laddoo': 4,
+                    'Pista Roll': 0,
+                    'Ajmeri Kalakand': 0
+                }
+            }
+        };
+
+        // Initialize default variant index 0 for every product
+        PRODUCTS.forEach(p => { state.selectedVariants[p.id] = 0; });
+
+        // Set default reservation date to today
+        window.addEventListener('DOMContentLoaded', () => {
+            const dateInput = document.getElementById('book-date');
+            if (dateInput) {
+                const today = new Date().toISOString().split('T')[0];
+                dateInput.value = today;
+                dateInput.min = today;
+            }
+            renderProducts();
+            renderCart();
+            renderBoxBuilderSweets();
+        });
+
+        // 3. RENDER PRODUCT CATALOG
+        function renderProducts() {
+            const grid = document.getElementById('product-grid');
+            const emptyState = document.getElementById('empty-catalog-state');
+            const banner = document.getElementById('active-filter-banner');
+            const statusText = document.getElementById('filter-status-text');
+
+            const filtered = PRODUCTS.filter(product => {
+                const matchesCat = state.selectedCategory === 'All' || product.category === state.selectedCategory;
+                const matchesTags = state.activeTags.every(tag => product.tags.includes(tag));
+                const q = state.searchQuery.trim().toLowerCase();
+                const matchesSearch = !q ||
+                    product.name.toLowerCase().includes(q) ||
+                    product.description.toLowerCase().includes(q) ||
+                    product.category.toLowerCase().includes(q);
+                return matchesCat && matchesTags && matchesSearch;
+            });
+
+            // Update filter status banner
+            if (state.activeTags.length > 0 || state.searchQuery.trim() !== '') {
+                banner.classList.remove('hidden');
+                statusText.textContent = `Showing ${filtered.length} handcrafted delicacies` +
+                    (state.searchQuery ? ` matching "${state.searchQuery}"` : '') +
+                    (state.activeTags.length ? ` • Tags: ${state.activeTags.join(', ')}` : '');
+            } else {
+                banner.classList.add('hidden');
+            }
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            grid.innerHTML = filtered.map(product => {
+                const activeVarIdx = state.selectedVariants[product.id] || 0;
+                const activeVariant = product.variants[activeVarIdx];
+                const isBestseller = product.tags.includes('Bestseller');
+                const isDesiGhee = product.tags.includes('Desi Ghee');
+                const isSugarFree = product.tags.includes('Sugar-Free');
+
+                return `
+                <article class="group bg-white rounded-3xl border border-gold/25 overflow-hidden shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <!-- Product Image & Quick View Overlay -->
+                        <div class="relative aspect-[4/3] overflow-hidden bg-ivoryDark">
+                            <img src="${product.image}" 
+                                 onerror="this.onerror=null;this.src='https://placehold.co/600x450/6B1D2F/FDFBF7?text=${encodeURIComponent(product.name)}';"
+                                 alt="${product.name}" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            
+                            <!-- Pure Veg Indicator (Indian FSSAI Green Dot in Square) -->
+                            <div title="100% Pure Vegetarian" class="absolute top-3 left-3 w-6 h-6 bg-white/95 rounded-md border-2 border-pistachio flex items-center justify-center shadow-sm">
+                                <span class="w-2.5 h-2.5 rounded-full bg-pistachio"></span>
+                            </div>
+
+                            <!-- Badges -->
+                            <div class="absolute top-3 right-3 flex flex-col items-end gap-1.5">
+                                ${isBestseller ? `<span class="px-2.5 py-1 rounded-full bg-maroon text-ivory text-[10px] font-bold uppercase tracking-wider shadow">★ Bestseller</span>` : ''}
+                                ${isSugarFree ? `<span class="px-2.5 py-1 rounded-full bg-pistachio text-white text-[10px] font-bold uppercase tracking-wider shadow">Sugar-Free</span>` : ''}
+                            </div>
+
+                            <!-- Quick View Button -->
+                            <button onclick="openQuickView('${product.id}')" class="absolute bottom-3 right-3 opacity-0 group-hover:opacity-100 focus:opacity-100 transition-opacity bg-ivory/95 hover:bg-maroon text-espresso hover:text-ivory px-3 py-1.5 rounded-full text-xs font-bold shadow-md flex items-center gap-1.5">
+                                <i class="fa-regular fa-eye"></i> Quick View
+                            </button>
+                        </div>
+
+                        <!-- Card Content -->
+                        <div class="p-5 pb-3">
+                            <div class="flex items-center justify-between text-[11px] font-semibold text-gold-dark uppercase tracking-wider mb-1">
+                                <span>${product.category}</span>
+                                ${isDesiGhee ? `<span class="text-maroon flex items-center gap-1"><i class="fa-solid fa-droplet text-[9px]"></i> Pure Desi Ghee</span>` : `<span>100% Eggless</span>`}
+                            </div>
+                            <h3 onclick="openQuickView('${product.id}')" class="font-serif font-bold text-lg text-espresso group-hover:text-maroon transition-colors cursor-pointer line-clamp-1">${product.name}</h3>
+                            <p class="text-xs text-espresso-muted mt-1.5 line-clamp-2 leading-relaxed">${product.description}</p>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Portion/Weight Selector & Add to Cart -->
+                    <div class="p-5 pt-2 space-y-3.5">
+                        <!-- Weight Pills -->
+                        <div class="flex flex-wrap gap-1.5">
+                            ${product.variants.map((v, idx) => `
+                                <button type="button" 
+                                        onclick="selectProductVariant('${product.id}', ${idx})" 
+                                        class="px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all ${idx === activeVarIdx ? 'bg-espresso text-ivory shadow-xs' : 'bg-ivoryDark text-espresso-muted hover:bg-gold/20'}">
+                                    ${v.label}
+                                </button>
+                            `).join('')}
+                        </div>
+
+                        <!-- Dynamic Price & Add Button -->
+                        <div class="flex items-center justify-between pt-2 border-t border-gold/15">
+                            <div>
+                                <span class="text-[10px] text-espresso-muted block">Inclusive of taxes</span>
+                                <span class="font-serif font-bold text-xl text-maroon">₹${activeVariant.price.toLocaleString('en-IN')}</span>
+                            </div>
+                            <button onclick="addToCart('${product.id}')" class="px-4 py-2.5 rounded-xl bg-maroon hover:bg-maroon-dark text-ivory font-bold text-xs shadow-sm hover:shadow-md transition-all active:scale-95 flex items-center gap-1.5">
+                                <i class="fa-solid fa-plus text-gold-light"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </article>
+                `;
+            }).join('');
+        }
+
+        // 4. FILTERING & SEARCH CONTROLS
+        function setCategory(cat) {
+            state.selectedCategory = cat;
+            document.querySelectorAll('.cat-tab').forEach(btn => {
+                if (btn.dataset.cat === cat) {
+                    btn.className = 'cat-tab active px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap bg-maroon text-ivory shadow-sm transition-all';
+                } else {
+                    btn.className = 'cat-tab px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap bg-white text-espresso border border-gold/30 hover:border-maroon transition-all';
+                }
+            });
+            renderProducts();
+        }
+
+        function filterAndScroll(cat) {
+            setCategory(cat);
+            document.getElementById('catalog-section').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function toggleTagFilter(tag) {
+            const idx = state.activeTags.indexOf(tag);
+            const pill = document.getElementById(`tag-${tag}`);
+            if (idx > -1) {
+                state.activeTags.splice(idx, 1);
+                pill.classList.remove('ring-2', 'ring-maroon', 'bg-gold/25');
+            } else {
+                state.activeTags.push(tag);
+                pill.classList.add('ring-2', 'ring-maroon', 'bg-gold/25');
+            }
+            renderProducts();
+        }
+
+        function handleSearch(val) {
+            state.searchQuery = val;
+            renderProducts();
+            if (val.trim().length > 1) {
+                const catalog = document.getElementById('catalog-section');
+                const rect = catalog.getBoundingClientRect();
+                if (rect.top > window.innerHeight || rect.bottom < 0) {
+                    catalog.scrollIntoView({ behavior: 'smooth' });
+                }
+            }
+        }
+
+        function clearSearch() {
+            state.searchQuery = '';
+            document.getElementById('global-search-input').value = '';
+            renderProducts();
+        }
+
+        function resetAllFilters() {
+            state.selectedCategory = 'All';
+            state.activeTags = [];
+            state.searchQuery = '';
+            document.getElementById('global-search-input').value = '';
+            document.querySelectorAll('.tag-pill').forEach(p => p.classList.remove('ring-2', 'ring-maroon', 'bg-gold/25'));
+            setCategory('All');
+        }
+
+        function selectProductVariant(productId, variantIdx) {
+            state.selectedVariants[productId] = variantIdx;
+            renderProducts();
+        }
+
+        // 5. QUICK VIEW MODAL
+        function openQuickView(productId) {
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+            const activeVarIdx = state.selectedVariants[product.id] || 0;
+            const activeVariant = product.variants[activeVarIdx];
+
+            const container = document.getElementById('quick-view-content');
+            container.innerHTML = `
+                <div class="relative bg-ivoryDark aspect-square md:aspect-auto">
+                    <img src="${product.image}" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/600x600/6B1D2F/FDFBF7?text=${encodeURIComponent(product.name)}';"
+                         alt="${product.name}" class="w-full h-full object-cover">
+                    <div class="absolute top-4 left-4 bg-white/95 px-2.5 py-1 rounded-lg border border-pistachio flex items-center gap-1.5 text-xs font-bold text-pistachio">
+                        <span class="w-2.5 h-2.5 rounded-full bg-pistachio"></span> Pure Veg
+                    </div>
+                </div>
+                <div class="p-6 sm:p-8 flex flex-col justify-between space-y-4">
+                    <div class="space-y-3">
+                        <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">${product.category} • ${product.tags.join(' • ')}</span>
+                        <h3 class="font-serif text-2xl font-bold text-espresso">${product.name}</h3>
+                        <p class="text-sm text-espresso-muted leading-relaxed">${product.description}</p>
+                        
+                        <div class="bg-ivoryDark/80 p-3.5 rounded-2xl space-y-2 text-xs border border-gold/20">
+                            <p><strong class="text-espresso">Key Ingredients:</strong> <span class="text-espresso-muted">${product.ingredients}</span></p>
+                            <p><strong class="text-espresso">Shelf Life:</strong> <span class="text-espresso-muted">${product.shelfLife}</span></p>
+                            <p><strong class="text-espresso">Allergen Info:</strong> <span class="text-maroon font-medium">${product.allergens}</span></p>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-espresso mb-1.5">Choose Portion / Weight:</label>
+                            <div class="flex flex-wrap gap-2">
+                                ${product.variants.map((v, idx) => `
+                                    <button onclick="selectProductVariant('${product.id}', ${idx}); openQuickView('${product.id}')" 
+                                            class="px-3 py-1.5 rounded-xl text-xs font-bold border ${idx === activeVarIdx ? 'bg-maroon text-ivory border-maroon' : 'bg-white text-espresso border-gold/35'}">
+                                        ${v.label} — ₹${v.price}
+                                    </button>
+                                `).join('')}
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-gold/25 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-espresso-muted block">Selected Price</span>
+                            <span class="font-serif font-bold text-2xl text-maroon">₹${activeVariant.price.toLocaleString('en-IN')}</span>
+                        </div>
+                        <button onclick="addToCart('${product.id}'); closeModal('quick-view-modal')" class="px-6 py-3 rounded-xl bg-maroon hover:bg-maroon-dark text-ivory font-bold text-sm shadow-lg transition-all">
+                            Add to Royal Basket
+                        </button>
+                    </div>
+                </div>
+            `;
+            openModal('quick-view-modal');
+        }
+
+        // 6. CUSTOM MITHAI & GIFT BOX BUILDER LOGIC
+        function openBoxBuilder() {
+            renderBoxBuilderSweets();
+            openModal('box-builder-modal');
+        }
+
+        function selectBoxSize(size, price) {
+            state.boxBuilder.size = size;
+            state.boxBuilder.price = price;
+
+            document.querySelectorAll('.box-size-btn').forEach(btn => {
+                if (parseInt(btn.dataset.size) === size) {
+                    btn.className = 'box-size-btn active p-3 rounded-2xl border-2 border-maroon bg-maroon/5 text-left transition-all';
+                } else {
+                    btn.className = 'box-size-btn p-3 rounded-2xl border border-gold/40 bg-white text-left transition-all';
+                }
+            });
+
+            // Adjust current selections if exceeding new smaller box
+            let total = getBoxSelectedCount();
+            if (total > size) {
+                Object.keys(state.boxBuilder.selections).forEach(k => state.boxBuilder.selections[k] = 0);
+            }
+            renderBoxBuilderSweets();
+        }
+
+        function getBoxSelectedCount() {
+            return Object.values(state.boxBuilder.selections).reduce((a, b) => a + b, 0);
+        }
+
+        function updateBoxSweetQty(sweetName, delta) {
+            const currentTotal = getBoxSelectedCount();
+            const currentQty = state.boxBuilder.selections[sweetName] || 0;
+
+            if (delta > 0 && currentTotal + delta > state.boxBuilder.size) {
+                showToast(`Box capacity is ${state.boxBuilder.size} pieces. Remove a sweet or choose a larger box.`, 'warning');
+                return;
+            }
+            if (currentQty + delta < 0) return;
+
+            state.boxBuilder.selections[sweetName] = currentQty + delta;
+            renderBoxBuilderSweets();
+        }
+
+        function renderBoxBuilderSweets() {
+            const list = document.getElementById('box-sweets-list');
+            const badge = document.getElementById('box-counter-badge');
+            const priceEl = document.getElementById('box-total-price');
+            const addBtn = document.getElementById('add-custom-box-btn');
+
+            const totalSelected = getBoxSelectedCount();
+            const targetSize = state.boxBuilder.size;
+
+            badge.textContent = `${totalSelected} / ${targetSize} Pieces Selected`;
+            badge.className = totalSelected === targetSize
+                ? 'text-xs font-bold px-3 py-1 rounded-full bg-pistachio text-white'
+                : 'text-xs font-bold px-3 py-1 rounded-full bg-gold/25 text-espresso';
+
+            priceEl.textContent = `₹${state.boxBuilder.price.toLocaleString('en-IN')}`;
+            addBtn.disabled = totalSelected !== targetSize;
+            addBtn.textContent = totalSelected === targetSize
+                ? 'Add Custom Box to Cart'
+                : `Select ${targetSize - totalSelected} More Pieces`;
+
+            list.innerHTML = Object.entries(state.boxBuilder.selections).map(([name, qty]) => `
+                <div class="flex items-center justify-between p-3 rounded-2xl bg-white border border-gold/30">
+                    <div>
+                        <p class="font-bold text-xs sm:text-sm text-espresso">${name}</p>
+                        <p class="text-[11px] text-espresso-muted">Pure Desi Ghee • Fresh</p>
+                    </div>
+                    <div class="flex items-center gap-2 bg-ivoryDark rounded-xl p-1 border border-gold/25">
+                        <button type="button" onclick="updateBoxSweetQty('${name}', -4)" class="w-7 h-7 rounded-lg bg-white hover:bg-maroon hover:text-white font-bold text-xs transition-colors">-</button>
+                        <span class="w-7 text-center font-bold text-xs">${qty}</span>
+                        <button type="button" onclick="updateBoxSweetQty('${name}', 4)" class="w-7 h-7 rounded-lg bg-white hover:bg-maroon hover:text-white font-bold text-xs transition-colors">+</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function addCustomBoxToCart() {
+            const total = getBoxSelectedCount();
+            if (total !== state.boxBuilder.size) return;
+
+            const assortmentSummary = Object.entries(state.boxBuilder.selections)
+                .filter(([_, qty]) => qty > 0)
+                .map(([name, qty]) => `${qty}x ${name.split(' ')[0]}`)
+                .join(', ');
+
+            const note = document.getElementById('box-gift-message').value.trim();
+            const customKey = `custom-box-${Date.now()}`;
+
+            state.cart.push({
+                key: customKey,
+                id: 'custom-box',
+                name: `Custom Nawabi Mithai Box (${state.boxBuilder.size} Pcs)`,
+                variantLabel: assortmentSummary,
+                price: state.boxBuilder.price,
+                qty: 1,
+                image: 'https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=400&q=80',
+                customNote: note ? `Card: "${note}"` : ''
+            });
+
+            closeModal('box-builder-modal');
+            renderCart();
+            openCart();
+            showToast('Custom Royal Mithai Box added to your basket!');
+        }
+
+        // 7. SHOPPING CART STATE & DRAWER LOGIC
+        function addToCart(productId) {
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+            const varIdx = state.selectedVariants[productId] || 0;
+            const variant = product.variants[varIdx];
+            const itemKey = `${product.id}-${variant.label}`;
+
+            const existing = state.cart.find(item => item.key === itemKey);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                state.cart.push({
+                    key: itemKey,
+                    id: product.id,
+                    name: product.name,
+                    variantLabel: variant.label,
+                    price: variant.price,
+                    qty: 1,
+                    image: product.image,
+                    customNote: ''
+                });
+            }
+
+            renderCart();
+            showToast(`Added ${product.name} (${variant.label}) to basket`);
+        }
+
+        function quickAddById(productId) {
+            addToCart(productId);
+            openCart();
+        }
+
+        function updateCartQty(key, delta) {
+            const idx = state.cart.findIndex(item => item.key === key);
+            if (idx === -1) return;
+            state.cart[idx].qty += delta;
+            if (state.cart[idx].qty <= 0) {
+                state.cart.splice(idx, 1);
+            }
+            renderCart();
+        }
+
+        function applyPromoCode() {
+            const code = document.getElementById('promo-input').value.trim().toUpperCase();
+            const feedback = document.getElementById('promo-feedback');
+            if (code === 'NAWABI15') {
+                state.promoApplied = true;
+                feedback.textContent = '✓ Code NAWABI15 applied! 15% Royal Privilege Discount active.';
+                feedback.className = 'text-xs font-semibold text-pistachio block';
+                renderCart();
+                showToast('15% Discount (NAWABI15) applied!');
+            } else {
+                feedback.textContent = 'Invalid code. Try NAWABI15 for 15% off.';
+                feedback.className = 'text-xs font-semibold text-maroon block';
+            }
+        }
+
+        function setDeliverySlot(slot) {
+            state.deliverySlot = slot;
+            const expBtn = document.getElementById('slot-express');
+            const schBtn = document.getElementById('slot-scheduled');
+            if (slot === 'Express 45-Min') {
+                expBtn.className = 'slot-btn py-2 px-2.5 rounded-xl border-2 border-maroon bg-maroon/5 font-bold text-maroon flex items-center justify-center gap-1.5';
+                schBtn.className = 'slot-btn py-2 px-2.5 rounded-xl border border-gold/35 bg-ivory font-semibold text-espresso flex items-center justify-center gap-1.5';
+            } else {
+                schBtn.className = 'slot-btn py-2 px-2.5 rounded-xl border-2 border-maroon bg-maroon/5 font-bold text-maroon flex items-center justify-center gap-1.5';
+                expBtn.className = 'slot-btn py-2 px-2.5 rounded-xl border border-gold/35 bg-ivory font-semibold text-espresso flex items-center justify-center gap-1.5';
+            }
+        }
+
+        function renderCart() {
+            const container = document.getElementById('cart-items-container');
+            const footer = document.getElementById('cart-footer');
+            const badge = document.getElementById('nav-cart-badge');
+
+            const totalItems = state.cart.reduce((sum, item) => sum + item.qty, 0);
+            badge.textContent = totalItems;
+
+            const subtotal = state.cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            // Free Gift & Delivery Bar (Threshold ₹1,499)
+            const threshold = 1499;
+            const pct = Math.min(100, Math.round((subtotal / threshold) * 100));
+            document.getElementById('free-gift-bar').style.width = `${pct}%`;
+            document.getElementById('free-gift-pct').textContent = `${pct}%`;
+
+            const giftText = document.getElementById('free-gift-text');
+            if (subtotal >= threshold) {
+                giftText.innerHTML = `<span class="text-pistachio font-bold"><i class="fa-solid fa-gift mr-1"></i> Unlocked: Free Express Delivery + Festive Gift Box!</span>`;
+            } else {
+                const remaining = threshold - subtotal;
+                giftText.innerHTML = `Add <strong class="text-maroon">₹${remaining.toLocaleString('en-IN')}</strong> more for Free Delivery + Gift Box!`;
+            }
+
+            if (state.cart.length === 0) {
+                footer.classList.add('hidden');
+                container.innerHTML = `
+                    <div class="h-full flex flex-col items-center justify-center text-center py-12 px-4">
+                        <div class="w-16 h-16 rounded-full bg-gold/15 text-gold flex items-center justify-center text-2xl mb-3">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+                        <h4 class="font-serif text-xl font-bold text-espresso">Your Royal Basket is Empty</h4>
+                        <p class="text-xs text-espresso-muted mt-1 mb-5">Explore Lucknow’s finest pure desi ghee mithai, eggless cakes &amp; Awadhi platters.</p>
+                        <button onclick="closeCart(); filterAndScroll('All')" class="px-6 py-2.5 rounded-full bg-maroon text-ivory text-xs font-bold">Browse Fresh Menu</button>
+                    </div>
+                `;
+                return;
+            }
+
+            footer.classList.remove('hidden');
+            container.innerHTML = state.cart.map(item => `
+                <div class="flex gap-3.5 bg-white p-3.5 rounded-2xl border border-gold/25 shadow-2xs">
+                    <img src="${item.image}" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/150x150/6B1D2F/FDFBF7?text=Shree';"
+                         alt="${item.name}" class="w-16 h-16 rounded-xl object-cover shrink-0 bg-ivoryDark">
+                    <div class="flex-1 min-w-0">
+                        <h4 class="font-serif font-bold text-sm text-espresso truncate">${item.name}</h4>
+                        <p class="text-[11px] text-espresso-muted">${item.variantLabel}</p>
+                        ${item.customNote ? `<p class="text-[10px] text-maroon italic mt-0.5 truncate">${item.customNote}</p>` : ''}
+                        <div class="flex items-center justify-between mt-2">
+                            <span class="font-bold text-sm text-maroon">₹${(item.price * item.qty).toLocaleString('en-IN')}</span>
+                            <div class="flex items-center gap-2 bg-ivoryDark rounded-lg px-1.5 py-0.5 border border-gold/25">
+                                <button onclick="updateCartQty('${item.key}', -1)" class="w-6 h-6 text-xs font-bold hover:text-maroon">-</button>
+                                <span class="text-xs font-bold w-4 text-center">${item.qty}</span>
+                                <button onclick="updateCartQty('${item.key}', 1)" class="w-6 h-6 text-xs font-bold hover:text-maroon">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            // Calculate totals
+            const discount = state.promoApplied ? Math.round(subtotal * 0.15) : 0;
+            const deliveryFee = subtotal >= threshold ? 0 : 49;
+            const grandTotal = subtotal - discount + deliveryFee;
+
+            document.getElementById('cart-subtotal').textContent = `₹${subtotal.toLocaleString('en-IN')}`;
+            const discountRow = document.getElementById('discount-row');
+            if (state.promoApplied) {
+                discountRow.classList.remove('hidden');
+                document.getElementById('cart-discount').textContent = `-₹${discount.toLocaleString('en-IN')}`;
+            } else {
+                discountRow.classList.add('hidden');
+            }
+
+            document.getElementById('cart-delivery-fee').innerHTML = deliveryFee === 0
+                ? `<span class="text-pistachio font-bold">FREE</span>`
+                : `₹${deliveryFee}`;
+            document.getElementById('cart-grand-total').textContent = `₹${grandTotal.toLocaleString('en-IN')}`;
+            document.getElementById('checkout-total-pill').textContent = `₹${grandTotal.toLocaleString('en-IN')}`;
+        }
+
+        // 8. CHECKOUT, TABLE BOOKING & BULK INQUIRY HANDLERS
+        function openCheckoutModal() {
+            closeCart();
+            const outlet = document.getElementById('locality-select').value;
+            document.getElementById('checkout-outlet-label').textContent = outlet;
+            document.getElementById('checkout-form-view').classList.remove('hidden');
+            document.getElementById('checkout-receipt-view').classList.add('hidden');
+            openModal('checkout-modal');
+        }
+
+        function completeOrder(e) {
+            e.preventDefault();
+            const outlet = document.getElementById('locality-select').value;
+            const totalText = document.getElementById('cart-grand-total').textContent;
+            const randomId = `#SBS-LKO-${Math.floor(1000 + Math.random() * 9000)}`;
+
+            document.getElementById('receipt-order-id').textContent = randomId;
+            document.getElementById('receipt-outlet').textContent = outlet;
+            document.getElementById('receipt-slot').textContent = state.deliverySlot;
+            document.getElementById('receipt-amount').textContent = totalText;
+
+            document.getElementById('checkout-form-view').classList.add('hidden');
+            document.getElementById('checkout-receipt-view').classList.remove('hidden');
+        }
+
+        function resetAfterOrder() {
+            state.cart = [];
+            state.promoApplied = false;
+            document.getElementById('promo-input').value = '';
+            document.getElementById('promo-feedback').classList.add('hidden');
+            renderCart();
+            closeModal('checkout-modal');
+        }
+
+        function handleTableBooking(e) {
+            e.preventDefault();
+            const outlet = document.getElementById('book-outlet').value;
+            const guests = document.getElementById('book-guests').value;
+            const time = document.getElementById('book-time').value;
+            const name = document.getElementById('book-name').value;
+
+            showToast(`Table Reserved for ${name} (${guests}) at ${outlet} • ${time}`);
+            e.target.reset();
+        }
+
+        function openBulkModal() {
+            openModal('bulk-inquiry-modal');
+        }
+
+        function handleBulkSubmit(e) {
+            e.preventDefault();
+            closeModal('bulk-inquiry-modal');
+            showToast('Inquiry received! Our Lucknow Wedding & Gifting Concierge will call you within 30 mins.');
+            e.target.reset();
+        }
+
+        function handleNewsletter(e) {
+            e.preventDefault();
+            showToast('Welcome to the Shree Bakers Royal Circle! Use code NAWABI15 at checkout.');
+            e.target.reset();
+        }
+
+        // 9. UI HELPERS (DRAWERS, MODALS, TOASTS)
+        function openCart() {
+            document.getElementById('cart-backdrop').classList.remove('hidden');
+            document.getElementById('cart-drawer').classList.remove('translate-x-full');
+        }
+
+        function closeCart() {
+            document.getElementById('cart-backdrop').classList.add('hidden');
+            document.getElementById('cart-drawer').classList.add('translate-x-full');
+        }
+
+        function openModal(id) {
+            const el = document.getElementById(id);
+            el.classList.remove('hidden');
+            el.classList.add('flex');
+        }
+
+        function closeModal(id) {
+            const el = document.getElementById(id);
+            el.classList.add('hidden');
+            el.classList.remove('flex');
+        }
+
+        function toggleSearchBar() {
+            const bar = document.getElementById('header-search-bar');
+            bar.classList.toggle('hidden');
+            if (!bar.classList.contains('hidden')) {
+                document.getElementById('global-search-input').focus();
+            }
+        }
+
+        function toggleMobileMenu() {
+            document.getElementById('mobile-nav-menu').classList.toggle('hidden');
+        }
+
+        function showToast(message, type = 'success') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = 'toast-enter pointer-events-auto bg-espresso text-ivory px-4 py-3 rounded-2xl shadow-2xl border border-gold/40 flex items-center gap-3 text-xs sm:text-sm font-medium';
+            toast.innerHTML = `
+                <span class="w-6 h-6 rounded-full ${type === 'warning' ? 'bg-gold text-espresso' : 'bg-pistachio text-white'} flex items-center justify-center shrink-0 text-xs">
+                    <i class="fa-solid ${type === 'warning' ? 'fa-exclamation' : 'fa-check'}"></i>
+                </span>
+                <span>${message}</span>
+            `;
+            container.appendChild(toast);
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transform = 'translateX(100%)';
+                toast.style.transition = 'all 0.3s ease';
+                setTimeout(() => toast.remove(), 300);
+            }, 3400);
+        }
+    </script>
+</body>
+</html>
